@@ -5421,5 +5421,27 @@
     "games": 50,
     "url": "https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-18_fry-test-pt-2.zip",
     "sha256": "66358fb32d512dd6ec3ce345372b5481e5adbbefc3f499cc3e8c3ce5eaf3ff98"
+  },
+  {
+    "pgn": "ccc_2026-11-18_fry-test-pt-3.pgn",
+    "zip": "ccc_2026-11-18_fry-test-pt-3.zip",
+    "year": 2026,
+    "start": "261118",
+    "end": "261119",
+    "event": "Fry Test: pt. 3",
+    "games": 50,
+    "url": "https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-18_fry-test-pt-3.zip",
+    "sha256": "3b45d220c6747d8666e44aa1115ac7e17beb47869ce2573875a633592cd5cb85"
+  },
+  {
+    "pgn": "ccc_2026-11-20_26-rapid-qualifier-3.pgn",
+    "zip": "ccc_2026-11-20_26-rapid-qualifier-3.zip",
+    "year": 2026,
+    "start": "261120",
+    "end": "261127",
+    "event": "CCC 26 Rapid: Qualifier #3",
+    "games": 396,
+    "url": "https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-20_26-rapid-qualifier-3.zip",
+    "sha256": "ae1878f267ee00baf051b552d87d424addd887e96d65f8db5347810709f9c2a7"
   }
 ]

@@ -491,3 +491,5 @@ ccc_2026-11-02_26-rapid-qualifier-1.pgn: 396
 ccc_2026-11-10_26-rapid-qualifier-2.pgn: 131
 ccc_2026-11-18_fry-test-pt-1.pgn: 2
 ccc_2026-11-18_fry-test-pt-2.pgn: 50
+ccc_2026-11-18_fry-test-pt-3.pgn: 50
+ccc_2026-11-20_26-rapid-qualifier-3.pgn: 396

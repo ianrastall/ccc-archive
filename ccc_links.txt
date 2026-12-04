@@ -491,3 +491,5 @@ https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-02_26-rapid-
 https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-10_26-rapid-qualifier-2.zip
 https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-18_fry-test-pt-1.zip
 https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-18_fry-test-pt-2.zip
+https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-18_fry-test-pt-3.zip
+https://github.com/ianrastall/ccc-archive/raw/main/2026/ccc_2026-11-20_26-rapid-qualifier-3.zip

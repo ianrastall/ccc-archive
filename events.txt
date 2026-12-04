@@ -491,3 +491,5 @@ ccc_2026-11-02_26-rapid-qualifier-1.pgn: CCC 26 Rapid: Qualifier #1
 ccc_2026-11-10_26-rapid-qualifier-2.pgn: CCC 26 Rapid: Qualifier #2
 ccc_2026-11-18_fry-test-pt-1.pgn: Fry Test: pt. 1
 ccc_2026-11-18_fry-test-pt-2.pgn: Fry Test: pt. 2
+ccc_2026-11-18_fry-test-pt-3.pgn: Fry Test: pt. 3
+ccc_2026-11-20_26-rapid-qualifier-3.pgn: CCC 26 Rapid: Qualifier #3
